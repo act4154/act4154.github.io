@@ -1,6 +1,6 @@
 {
   "ads_enabled": true,
-  "ad_cooldown_seconds": 6,
+  "ad_cooldown_seconds": 60,
   "ads_per_day": 0,
   "min_version": "0"
 }
