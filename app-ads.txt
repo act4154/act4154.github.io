@@ -1,4 +1,6 @@
 # act4154 - authorised ad sellers for all apps (IAB app-ads.txt). One file for every app; keep it at the site root.
+# Google AdMob (Cueboom): publisher id from AdMob > Settings.
+google.com, pub-1736601989479778, DIRECT, f08c47fec0942fa0
 # Unity Ads: own line + the sellers list from Unity dashboard > Settings > Organization > App-ads.txt (update when Unity asks).
 unity.com, 18968554621241, DIRECT, 96cabb5fbdde37a7
 brightcom.com, 23120, RESELLER
